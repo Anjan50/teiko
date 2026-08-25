@@ -1,0 +1,6 @@
+population,responders_n,non_responders_n,responder_median_percentage,non_responder_median_percentage,test,statistic,p_value,significant_at_0_05
+b_cell,993,975,9.432278,9.788395,"Mann-Whitney U (two-sided, normal approximation)",459971.0,0.05570230973826624,False
+cd8_t_cell,993,975,24.728022,24.603067,"Mann-Whitney U (two-sided, normal approximation)",478176.0,0.6390858847346419,False
+cd4_t_cell,993,975,30.220564,29.657607,"Mann-Whitney U (two-sided, normal approximation)",515276.0,0.013344218813937629,True
+nk_cell,993,975,14.509282,14.799143,"Mann-Whitney U (two-sided, normal approximation)",464546.0,0.12105079805790872,False
+monocyte,993,975,19.609698,19.942333,"Mann-Whitney U (two-sided, normal approximation)",466510.0,0.16315013268752876,False
